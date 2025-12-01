@@ -1,0 +1,140 @@
+:root {
+  --red: #ff0000;
+  --red-dark: #b30000;
+  --red-light: #ffe5e5;
+  --rose: #cc6666;
+  --rose-focus: #ffcccc;
+}
+
+.title {
+  background-color: var(--red);
+  color: #ffffff;
+  text-align: center;
+  font-size: 1.25rem;
+}
+
+.submit-cell {
+  background-color: var(--red);
+  text-align: center;
+}
+
+.submit-btn {
+  background-color: var(--red-dark);
+  color: #ffffff;
+  border: none;
+  padding: 10px 18px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+th[scope="row"] {
+  text-align: right;
+  background-color: var(--red-light);
+  white-space: nowrap;
+}
+
+.input-cell,
+.input-cell label,
+.input-cell input[type="text"],
+.input-cell textarea,
+.input-cell select {
+  color: var(--rose);
+}
+
+.input-cell ::placeholder,
+.input-cell option {
+  color: var(--rose);
+}
+
+.input-cell select,
+.input-cell input[type="text"],
+.input-cell textarea {
+  border: 1px solid var(--rose);
+  border-radius: 8px;
+  padding: 6px 8px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+.input-cell select:focus,
+.input-cell input[type="text"]:focus,
+.input-cell textarea:focus {
+  outline: 2px solid var(--rose-focus);
+  outline-offset: 1px;
+}
+
+.input-cell input[type="checkbox"],
+.input-cell input[type="radio"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  margin: 0 6px 0 0;
+  cursor: pointer;
+  position: relative;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  vertical-align: middle;
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--rose);
+}
+
+.input-cell input[type="checkbox"] {
+  border-radius: 4px;
+}
+
+.input-cell input[type="checkbox"]:checked {
+  background-color: var(--rose);
+}
+
+.input-cell input[type="checkbox"]::after {
+  content: "";
+  position: absolute;
+  display: none;
+  width: 5px;
+  height: 9px;
+  border: 2px solid #ffffff;
+  border-top: none;
+  border-left: none;
+  top: 1px;
+  left: 5px;
+  transform: rotate(45deg);
+}
+
+.input-cell input[type="checkbox"]:checked::after {
+  display: block;
+}
+
+.input-cell input[type="radio"] {
+  border-radius: 50%;
+}
+
+.input-cell input[type="radio"]::after {
+  content: "";
+  position: absolute;
+  display: none;
+  width: 8px;
+  height: 8px;
+  background-color: var(--rose);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.input-cell input[type="radio"]:checked::after {
+  display: block;
+}
+
+.input-cell input[type="checkbox"]:focus-visible,
+.input-cell input[type="radio"]:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--rose-focus);
+  border-color: var(--rose);
+}
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  filter: grayscale(10%);
+}

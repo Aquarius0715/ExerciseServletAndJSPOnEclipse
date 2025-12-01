@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ピザ アンケート</title>
+  <link rel="stylesheet" href="25333589_qspx.css">
+  <script src="25333589_SPXX.js" defer></script>
+</head>
+<body>
+<form action="submit" method="post" id="pizzaForm">
+  <table border="1" cellpadding="6" cellspacing="0">
+    <colgroup>
+      <col style="width:20%">
+      <col style="width:40%">
+      <col style="width:40%">
+    </colgroup>
+
+    <tr>
+      <th colspan="3" class="title">ピザ アンケート</th>
+    </tr>
+
+    <tr>
+      <th scope="row"><label for="name">お名前</label></th>
+      <td class="input-cell">
+        <input type="text" id="name" name="name" placeholder="例：北野 太郎">
+      </td>
+      <td class="input-cell display-cell" data-for="name" aria-live="polite" role="status"></td>
+    </tr>
+
+    <tr>
+      <th scope="row">好きな生地</th>
+      <td class="input-cell">
+        <label><input type="radio" name="crust" value="thin"> うすい（Thin）</label><br>
+        <label><input type="radio" name="crust" value="deepdish"> ディープディッシュ（Deep-dish）</label><br>
+        <label><input type="radio" name="crust" value="stuffed"> スタッフド（Stuffed）</label>
+      </td>
+      <td class="input-cell display-cell" data-for="crust" aria-live="polite" role="status"></td>
+    </tr>
+
+    <tr>
+      <th scope="row">好きなトッピング</th>
+      <td class="input-cell">
+        <label><input type="checkbox" name="toppings" value="pepperoni"> ペパロニ</label><br>
+        <label><input type="checkbox" name="toppings" value="mushrooms"> マッシュルーム</label><br>
+        <label><input type="checkbox" name="toppings" value="pineapple"> パイナップル</label><br>
+        <label><input type="checkbox" name="toppings" value="onions"> オニオン</label>
+      </td>
+      <td class="input-cell display-cell" data-for="toppings" aria-live="polite" role="status"></td>
+    </tr>
+
+    <tr>
+      <th scope="row"><label for="sauce">好きなソース</label></th>
+      <td class="input-cell">
+        <select id="sauce" name="sauce">
+          <option value="">-- 選択してください --</option>
+          <option value="tomato">トマトソース</option>
+          <option value="pesto">ペスト</option>
+          <option value="whitegarlic">ホワイトガーリック</option>
+        </select>
+      </td>
+      <td class="input-cell display-cell" data-for="sauce" aria-live="polite" role="status"></td>
+    </tr>
+
+    <tr>
+      <th scope="row"><label for="comment">備考</label></th>
+      <td class="input-cell">
+        <textarea id="comment" name="comment" rows="4" cols="40" placeholder="ピザに関するご意見など"></textarea>
+      </td>
+      <td class="input-cell display-cell" data-for="comment" aria-live="polite" role="status"></td>
+    </tr>
+
+    <tr>
+      <td colspan="3" class="submit-cell">
+        <button type="submit" class="submit-btn" id="submitBtn" disabled>送信</button>
+      </td>
+    </tr>
+  </table>
+</form>
+</body>
+</html>
